@@ -1,4 +1,3 @@
-## Authentication
 **Appointments API supports OAuth Bearer Token authentication.**
 
 To connect the API with your webApp use the following url (from root) to start authentication (POST): [/api/Token](/api/Token).  
