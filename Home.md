@@ -1,5 +1,6 @@
 # Welcome to the Appointments wiki!
 This page is dedicated to Appointments API functionnalities.
+Use the side menu to navigate through he documentation!
 
 ## Release notes (semver):
 
