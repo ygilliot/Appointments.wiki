@@ -4,6 +4,10 @@ Use the side menu to navigate through he documentation!
 
 ## Release notes (semver):
 
+### 0.2.1 *2016-11-01*
+Add methods for People Controller, Improve tests.
+> * **People Controller** Added Create and Update (PUT) methods.
+
 ### 0.2.0 *2016-10-18*
 Provides functionalities in API for SignalR users.  
 Versionning support : format /api/v{version}/{controller}/{action}
