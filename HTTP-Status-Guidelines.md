@@ -8,4 +8,4 @@
 | 401           | Not Authorized| The Web API is requesting the client to authenticate. |
 | 403           | Forbidden     | The server understood the request, but is refusing to fulfill it due to restrictions in the client's authorization. Do not try again. |
 | 404           | Not Found     | The resource was not found. There is nothing on that endpoint URI. |
-| 500           | Internal Server Error | It worked! | The author of the service did something wrong. Something went bad on the server. (IOW: the Web API is fucked up)
+| 500           | Internal Server Error | The author of the service did something wrong. Something went bad on the server. (IOW: the Web API is fucked up) | The author of the service did something wrong. Something went bad on the server. (IOW: the Web API is fucked up)
