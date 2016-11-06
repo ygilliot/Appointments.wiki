@@ -4,6 +4,11 @@ Use the side menu to navigate through he documentation!
 
 ## Release notes (semver):
 
+### 0.2.3 *2016-11-06*
+Add methods for People Controller, and associated tests.
+> * **People Controller** Added Delete method.
+> * **People Controller** Updated Put and Patch methods to use a username parameter.
+
 ### 0.2.2 *2016-11-02*
 Add methods for People Controller, and associated tests.
 > * **People Controller** Added Update (PATCH) method.
